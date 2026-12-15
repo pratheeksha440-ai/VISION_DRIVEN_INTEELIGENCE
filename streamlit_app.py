@@ -9,6 +9,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 # Import our domain engines
+from sign_language_feature import render_sign_language_feature
 from agriculture_engine import analyze_ripeness, analyze_leaf_disease, PRODUCE_LIST
 from food_engine import FOOD_DATA, recognize_food_from_image, DEFAULT_PORTIONS
 from vision_engine import process_detections, describe_scene
@@ -835,6 +836,9 @@ with tab_vision:
     </script>
     """
     components.html(vision_active_html, height=650)
+
+    # New SignSpeak AI feature (existing vision assistant remains unchanged)
+    render_sign_language_feature()
 
 
 # ========================================================
