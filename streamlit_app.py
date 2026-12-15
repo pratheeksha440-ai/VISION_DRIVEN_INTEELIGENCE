@@ -835,10 +835,17 @@ with tab_vision:
         }
     </script>
     """
-    components.html(vision_active_html, height=650)
+    # Sub-tabs (same style as the Agriculture tab) so no scrolling is needed
+    vision_sub_scanner, vision_sub_sign = st.tabs([
+        "👁️ Live Obstacle Scanner",
+        "🤟 SignSpeak AI – Sign Language"
+    ])
 
-    # New SignSpeak AI feature (existing vision assistant remains unchanged)
-    render_sign_language_feature()
+    with vision_sub_scanner:
+        components.html(vision_active_html, height=650)
+
+    with vision_sub_sign:
+        render_sign_language_feature()
 
 
 # ========================================================
