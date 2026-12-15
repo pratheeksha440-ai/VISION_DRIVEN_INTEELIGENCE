@@ -1,15 +1,26 @@
 # ========================================================
-# Streamlit Cloud & Web Production Requirements
-# Deployable directly on share.streamlit.io / Render / Docker
+# VisionVerse - Streamlit Cloud Requirements
 # ========================================================
 
+# Core application
 streamlit>=1.28.0
-opencv-python-headless>=4.8.0
-numpy>=1.24.0
 pillow>=10.0.0
 pandas>=2.0.0
 
-# Optional ASGI server dependencies (if running app.py)
+# Computer Vision
+opencv-python-headless>=4.8.0
+mediapipe==0.10.21
+numpy==1.26.4
+
+# SignSpeak AI - Webcam Streaming
+streamlit-webrtc==0.47.9
+av==13.1.0
+
+# Machine Learning
+scikit-learn==1.5.2
+joblib==1.4.2
+
+# Backend dependencies
 starlette>=0.28.0
 uvicorn[standard]>=0.20.0
 python-multipart>=0.0.6
